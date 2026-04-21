@@ -6,6 +6,8 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
+    // IMPORTANT: force this migration to MySQL
+    protected $connection = 'mysql';
     /**
      * Run the migrations.
      */

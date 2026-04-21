@@ -16,7 +16,7 @@ return [
     |
     */
 
-    'default' => env('DB_CONNECTION', 'sqlite'),
+    'default' => env('DB_CONNECTION', 'sqlsrv'),
 
     /*
     |--------------------------------------------------------------------------
@@ -112,6 +112,85 @@ return [
             // 'encrypt' => env('DB_ENCRYPT', 'yes'),
             // 'trust_server_certificate' => env('DB_TRUST_SERVER_CERTIFICATE', 'false'),
         ],
+        // 'cha_sqlsrv' => [
+        //     'driver' => 'sqlsrv',
+        //     'host' => env('CHA_DB_HOST', 'localhost'),
+        //     'port' => env('CHA_DB_PORT', '1433'),
+        //     'database' => env('CHA_DB_DATABASE', ''),
+        //     'username' => env('CHA_DB_USERNAME', ''),
+        //     'password' => env('CHA_DB_PASSWORD', ''),
+        //     'charset' => env('DB_CHARSET', 'utf8'),
+        //     'prefix' => '',
+        //     'prefix_indexes' => true,
+        //     'encrypt' => false,
+        //     'trust_server_certificate' => true,
+        // ],
+        // 'cha_sqlsrv' => [
+        //     'driver' => 'sqlsrv',
+        //     'url' => env('CHA_DB_URL'),
+        //     'host' => env('CHA_DB_HOST', 'localhost'),
+        //     'port' => env('CHA_DB_PORT', '1433'),
+        //     'database' => env('CHA_DB_DATABASE', ''),
+        //     'username' => env('CHA_DB_USERNAME', ''),
+        //     'password' => env('CHA_DB_PASSWORD', ''),
+        //     'charset' => env('DB_CHARSET', 'utf8'),
+        //     'prefix' => '',
+        //     'prefix_indexes' => true,
+        //     'encrypt' => false,
+        //     'trust_server_certificate' => true,
+        // ],
+
+
+        // 'sage_sqlsrv' => [
+        //     'driver' => 'sqlsrv',
+        //     'url' => env('SAGE_DB_URL'),
+        //     'host' => env('SAGE_DB_HOST', 'localhost'),
+        //     'port' => env('SAGE_DB_PORT', '1433'),
+        //     'database' => env('SAGE_DB_DATABASE', ''),
+        //     'username' => env('SAGE_DB_USERNAME', ''),
+        //     'password' => env('SAGE_DB_PASSWORD', ''),
+        //     'charset' => env('DB_CHARSET', 'utf8'),
+        //     'prefix' => '',
+        //     'prefix_indexes' => true,
+        //     'encrypt' => false,
+        //     'trust_server_certificate' => true,
+        // ],
+
+        'cha_sqlsrv' => [
+            'driver' => 'sqlsrv',
+            'url' => env('CHA_DB_URL'),
+            'host' => env('CHA_DB_HOST', 'localhost'),
+            'port' => env('CHA_DB_PORT', '1433'),
+            'database' => env('CHA_DB_DATABASE', ''),
+            'username' => env('CHA_DB_USERNAME', ''),
+            'password' => env('CHA_DB_PASSWORD', ''),
+            'charset' => env('DB_CHARSET', 'utf8'),
+            'prefix' => '',
+            'prefix_indexes' => true,
+
+            // ODBC Driver 18 friendly:
+            'encrypt' => env('CHA_DB_ENCRYPT', 'no'),
+            'trust_server_certificate' => env('CHA_DB_TRUST_SERVER_CERTIFICATE', 'yes'),
+        ],
+
+        'sage_sqlsrv' => [
+            'driver' => 'sqlsrv',
+            'url' => env('SAGE_DB_URL'),
+            'host' => env('SAGE_DB_HOST', 'localhost'),
+            'port' => env('SAGE_DB_PORT', '1433'),
+            'database' => env('SAGE_DB_DATABASE', ''),
+            'username' => env('SAGE_DB_USERNAME', ''),
+            'password' => env('SAGE_DB_PASSWORD', ''),
+            'charset' => env('DB_CHARSET', 'utf8'),
+            'prefix' => '',
+            'prefix_indexes' => true,
+
+            // ODBC Driver 18 friendly:
+            'encrypt' => env('SAGE_DB_ENCRYPT', 'no'),
+            'trust_server_certificate' => env('SAGE_DB_TRUST_SERVER_CERTIFICATE', 'yes'),
+        ],
+
+
 
     ],
 
